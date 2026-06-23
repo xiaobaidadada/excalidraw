@@ -11,7 +11,7 @@ import {
   curvePointAtLength,
 } from "@xiaobaidadada/math";
 
-import { getCurvePathOps } from "@excalidraw/utils/shape";
+import { getCurvePathOps } from "@xiaobaidadada/utils/shape";
 
 import {
   DRAGGING_THRESHOLD,

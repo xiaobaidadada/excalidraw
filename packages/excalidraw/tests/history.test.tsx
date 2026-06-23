@@ -23,7 +23,7 @@ import {
   randomId,
 } from "@xiaobaidadada/common";
 
-import "@excalidraw/utils/test-utils";
+import "@xiaobaidadada/utils/test-utils";
 
 import { ElementsDelta, AppStateDelta } from "@xiaobaidadada/element";
 

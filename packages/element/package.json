@@ -1,6 +1,6 @@
 {
   "name": "@xiaobaidadada/element",
-  "version": "0.18.8",
+  "version": "0.18.9",
   "type": "module",
   "types": "./dist/types/element/src/index.d.ts",
   "main": "./dist/prod/index.js",
@@ -64,8 +64,8 @@
     "build:esm-npm": "rimraf dist && node ../../scripts/buildBase.js && npm run gen:types"
   },
   "dependencies": {
-    "@xiaobaidadada/common": "0.18.8",
-    "@xiaobaidadada/math": "0.18.8",
-    "@xiaobaidadada/fractional-indexing": "0.18.8"
+    "@xiaobaidadada/common": "0.18.9",
+    "@xiaobaidadada/math": "0.18.9",
+    "@xiaobaidadada/fractional-indexing": "0.18.9"
   }
 }

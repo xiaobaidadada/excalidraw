@@ -1,6 +1,6 @@
 {
   "name": "@xiaobaidadada/fractional-indexing",
-  "version": "0.18.8",
+  "version": "0.18.9",
   "description": "Provides functions for generating ordering strings",
   "type": "module",
   "types": "./dist/types/fractional-indexing/src/index.d.ts",

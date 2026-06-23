@@ -14,7 +14,7 @@ import {
   pointFromArray,
   pointRotateRads,
 } from "@xiaobaidadada/math";
-import { getCurvePathOps } from "@excalidraw/utils/shape";
+import { getCurvePathOps } from "@xiaobaidadada/utils/shape";
 import { pointsOnBezierCurves } from "points-on-curve";
 
 import type {

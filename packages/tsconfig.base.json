@@ -19,8 +19,8 @@
       "@excalidraw/excalidraw/*": ["./excalidraw/*"],
       "@xiaobaidadada/math": ["./math/src/index.ts"],
       "@xiaobaidadada/math/*": ["./math/src/*"],
-      "@excalidraw/utils": ["./utils/src/index.ts"],
-      "@excalidraw/utils/*": ["./utils/src/*"],
+      "@xiaobaidadada/utils": ["./utils/src/index.ts"],
+      "@xiaobaidadada/utils/*": ["./utils/src/*"],
       "@xiaobaidadada/fractional-indexing": ["./fractional-indexing/src/index.ts"],
       "@xiaobaidadada/fractional-indexing/*": ["./fractional-indexing/src/*"]
     }

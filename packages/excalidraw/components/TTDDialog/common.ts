@@ -6,7 +6,7 @@ import {
 
 import { convertToExcalidrawElements } from "@xiaobaidadada/element";
 
-import { exportToCanvas } from "@excalidraw/utils";
+import { exportToCanvas } from "@xiaobaidadada/utils";
 
 import type {
   NonDeletedExcalidrawElement,

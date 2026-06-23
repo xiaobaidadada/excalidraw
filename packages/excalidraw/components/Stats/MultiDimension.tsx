@@ -16,7 +16,7 @@ import { getBoundTextElement, handleBindTextResize } from "@xiaobaidadada/elemen
 
 import { isTextElement } from "@xiaobaidadada/element";
 
-import { getCommonBounds } from "@excalidraw/utils";
+import { getCommonBounds } from "@xiaobaidadada/utils";
 
 import type {
   ElementsMap,

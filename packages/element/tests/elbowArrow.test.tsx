@@ -12,7 +12,7 @@ import {
   queryByTestId,
   render,
 } from "@excalidraw/excalidraw/tests/test-utils";
-import "@excalidraw/utils/test-utils";
+import "@xiaobaidadada/utils/test-utils";
 import { bindBindingElement } from "@xiaobaidadada/element";
 
 import type { LocalPoint } from "@xiaobaidadada/math";

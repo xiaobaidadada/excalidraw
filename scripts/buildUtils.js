@@ -22,7 +22,7 @@ const getConfig = (outdir) => ({
       __dirname,
       "../packages/fractional-indexing/src",
     ),
-    "@excalidraw/utils": path.resolve(__dirname, "../packages/utils/src"),
+    "@xiaobaidadada/utils": path.resolve(__dirname, "../packages/utils/src"),
   },
 });
 

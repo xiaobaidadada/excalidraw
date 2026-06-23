@@ -1,6 +1,6 @@
 {
   "name": "@xiaobaidadada/common",
-  "version": "0.18.8",
+  "version": "0.18.9",
   "type": "module",
   "types": "./dist/types/common/src/index.d.ts",
   "main": "./dist/prod/index.js",

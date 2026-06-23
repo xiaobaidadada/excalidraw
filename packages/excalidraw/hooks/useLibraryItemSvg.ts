@@ -1,4 +1,4 @@
-import { exportToSvg } from "@excalidraw/utils/export";
+import { exportToSvg } from "@xiaobaidadada/utils/export";
 import { useEffect, useState } from "react";
 
 import { COLOR_PALETTE } from "@xiaobaidadada/common";

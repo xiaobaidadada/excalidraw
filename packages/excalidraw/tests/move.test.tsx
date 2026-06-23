@@ -2,7 +2,7 @@ import React from "react";
 import { vi } from "vitest";
 import { KEYS, reseed } from "@xiaobaidadada/common";
 import { bindBindingElement } from "@xiaobaidadada/element";
-import "@excalidraw/utils/test-utils";
+import "@xiaobaidadada/utils/test-utils";
 
 import type {
   ExcalidrawArrowElement,

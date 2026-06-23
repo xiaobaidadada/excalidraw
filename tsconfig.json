@@ -29,8 +29,8 @@
       "@xiaobaidadada/fractional-indexing/*": ["./packages/fractional-indexing/src/*"],
       "@xiaobaidadada/math": ["./packages/math/src/index.ts"],
       "@xiaobaidadada/math/*": ["./packages/math/src/*"],
-      "@excalidraw/utils": ["./packages/utils/src/index.ts"],
-      "@excalidraw/utils/*": ["./packages/utils/src/*"]
+      "@xiaobaidadada/utils": ["./packages/utils/src/index.ts"],
+      "@xiaobaidadada/utils/*": ["./packages/utils/src/*"]
     }
   },
   "include": ["packages", "excalidraw-app"],

@@ -1172,7 +1172,7 @@
   integrity sha512-GemHNF5Z6ga0BWBSX7GJaNBUchLu6RwTcAB84eX1MeckRNhNasAsPCdelDlFalz27iS4RuYEQh0bPE8SRxJgbQ==
 
 "@excalidraw/excalidraw@*":
-  version "0.18.8"
+  version "0.18.9"
   resolved "file:packages/excalidraw"
   dependencies:
     "@braintree/sanitize-url" "6.0.2"
@@ -1184,9 +1184,9 @@
     "@excalidraw/mermaid-to-excalidraw" "2.2.2"
     "@excalidraw/random-username" "1.1.0"
     "@lezer/highlight" "^1.0.0"
-    "@xiaobaidadada/common" "0.18.8"
-    "@xiaobaidadada/element" "0.18.8"
-    "@xiaobaidadada/math" "0.18.8"
+    "@xiaobaidadada/common" "0.18.9"
+    "@xiaobaidadada/element" "0.18.9"
+    "@xiaobaidadada/math" "0.18.9"
     browser-fs-access "0.38.0"
     canvas-roundrect-polyfill "0.0.1"
     clsx "1.1.1"
@@ -3597,22 +3597,22 @@
     "@webassemblyjs/ast" "1.14.1"
     "@xtuc/long" "4.2.2"
 
-"@xiaobaidadada/common@0.18.8", "@xiaobaidadada/common@file:/Users/xiaobaidadada/code-projects/excalidraw/packages/common":
-  version "0.18.8"
+"@xiaobaidadada/common@0.18.9", "@xiaobaidadada/common@file:/Users/xiaobaidadada/code-projects/excalidraw/packages/common":
+  version "0.18.9"
   resolved "file:packages/common"
   dependencies:
     tinycolor2 "1.6.0"
 
-"@xiaobaidadada/element@0.18.8", "@xiaobaidadada/element@file:/Users/xiaobaidadada/code-projects/excalidraw/packages/element":
-  version "0.18.8"
+"@xiaobaidadada/element@0.18.9", "@xiaobaidadada/element@file:/Users/xiaobaidadada/code-projects/excalidraw/packages/element":
+  version "0.18.9"
   resolved "file:packages/element"
   dependencies:
-    "@xiaobaidadada/common" "0.18.8"
-    "@xiaobaidadada/fractional-indexing" "0.18.8"
-    "@xiaobaidadada/math" "0.18.8"
+    "@xiaobaidadada/common" "0.18.9"
+    "@xiaobaidadada/fractional-indexing" "0.18.9"
+    "@xiaobaidadada/math" "0.18.9"
 
 "@xiaobaidadada/excalidraw@file:/Users/xiaobaidadada/code-projects/excalidraw/packages/excalidraw":
-  version "0.18.8"
+  version "0.18.9"
   resolved "file:packages/excalidraw"
   dependencies:
     "@braintree/sanitize-url" "6.0.2"
@@ -3624,9 +3624,9 @@
     "@excalidraw/mermaid-to-excalidraw" "2.2.2"
     "@excalidraw/random-username" "1.1.0"
     "@lezer/highlight" "^1.0.0"
-    "@xiaobaidadada/common" "0.18.8"
-    "@xiaobaidadada/element" "0.18.8"
-    "@xiaobaidadada/math" "0.18.8"
+    "@xiaobaidadada/common" "0.18.9"
+    "@xiaobaidadada/element" "0.18.9"
+    "@xiaobaidadada/math" "0.18.9"
     browser-fs-access "0.38.0"
     canvas-roundrect-polyfill "0.0.1"
     clsx "1.1.1"
@@ -3652,18 +3652,18 @@
     sass "1.51.0"
     tunnel-rat "0.1.2"
 
-"@xiaobaidadada/fractional-indexing@0.18.8", "@xiaobaidadada/fractional-indexing@file:/Users/xiaobaidadada/code-projects/excalidraw/packages/fractional-indexing":
-  version "0.18.8"
+"@xiaobaidadada/fractional-indexing@0.18.9", "@xiaobaidadada/fractional-indexing@file:/Users/xiaobaidadada/code-projects/excalidraw/packages/fractional-indexing":
+  version "0.18.9"
   resolved "file:packages/fractional-indexing"
 
-"@xiaobaidadada/math@0.18.8", "@xiaobaidadada/math@file:/Users/xiaobaidadada/code-projects/excalidraw/packages/math":
-  version "0.18.8"
+"@xiaobaidadada/math@0.18.9", "@xiaobaidadada/math@file:/Users/xiaobaidadada/code-projects/excalidraw/packages/math":
+  version "0.18.9"
   resolved "file:packages/math"
   dependencies:
-    "@xiaobaidadada/common" "0.18.8"
+    "@xiaobaidadada/common" "0.18.9"
 
 "@xiaobaidadada/utils@file:/Users/xiaobaidadada/code-projects/excalidraw/packages/utils":
-  version "0.18.8"
+  version "0.18.9"
   resolved "file:packages/utils"
   dependencies:
     "@braintree/sanitize-url" "6.0.2"
