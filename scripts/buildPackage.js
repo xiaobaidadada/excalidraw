@@ -75,10 +75,10 @@ const getConfig = (outdir) => ({
     "@excalidraw/utils": path.resolve(__dirname, "../packages/utils/src"),
   },
   external: [
-    "@excalidraw/common",
-    "@excalidraw/element",
-    "@excalidraw/math",
-    "@excalidraw/fractional-indexing",
+    "@xiaobaidadada/common",
+    "@xiaobaidadada/element",
+    "@xiaobaidadada/math",
+    "@xiaobaidadada/fractional-indexing",
   ],
   loader: {
     ".woff2": "file",

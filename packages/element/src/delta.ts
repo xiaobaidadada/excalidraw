@@ -6,7 +6,7 @@ import {
   isShallowEqual,
   isTestEnv,
   randomInteger,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import type {
   ExcalidrawElement,
@@ -17,7 +17,7 @@ import type {
   Ordered,
   OrderedExcalidrawElement,
   SceneElementsMap,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import type {
   DTO,

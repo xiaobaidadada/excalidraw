@@ -4,11 +4,11 @@ import type {
   throttleRAF,
   MIME_TYPES,
   EditorInterface,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
-import type { LinearElementEditor } from "@excalidraw/element";
+import type { LinearElementEditor } from "@xiaobaidadada/element";
 
-import type { MaybeTransformHandleType } from "@excalidraw/element";
+import type { MaybeTransformHandleType } from "@xiaobaidadada/element";
 
 import type {
   PointerType,
@@ -33,7 +33,7 @@ import type {
   ExcalidrawNonSelectionElement,
   BindMode,
   ExcalidrawTextElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import type {
   Merge,
@@ -46,8 +46,8 @@ import type {
   CaptureUpdateActionType,
   DurableIncrement,
   EphemeralIncrement,
-} from "@excalidraw/element";
-import type { GlobalPoint } from "@excalidraw/math";
+} from "@xiaobaidadada/element";
+import type { GlobalPoint } from "@xiaobaidadada/math";
 
 import type { Action } from "./actions/types";
 import type { Spreadsheet } from "./charts";

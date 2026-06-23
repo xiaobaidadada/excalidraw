@@ -32,8 +32,8 @@ if (!debugDom) {
   });
 }
 
-vi.mock("@excalidraw/common", async (importOriginal) => {
-  const module = await importOriginal<typeof import("@excalidraw/common")>();
+vi.mock("@xiaobaidadada/common", async (importOriginal) => {
+  const module = await importOriginal<typeof import("@xiaobaidadada/common")>();
 
   return {
     ...module,

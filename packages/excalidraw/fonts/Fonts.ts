@@ -5,10 +5,10 @@ import {
   WINDOWS_EMOJI_FALLBACK_FONT,
   getFontFamilyFallbacks,
   FONT_SIZES,
-} from "@excalidraw/common";
-import { getContainerElement } from "@excalidraw/element";
-import { charWidth } from "@excalidraw/element";
-import { containsCJK } from "@excalidraw/element";
+} from "@xiaobaidadada/common";
+import { getContainerElement } from "@xiaobaidadada/element";
+import { charWidth } from "@xiaobaidadada/element";
+import { containsCJK } from "@xiaobaidadada/element";
 
 import {
   FONT_METADATA,
@@ -16,20 +16,20 @@ import {
   getFontString,
   PromisePool,
   promiseTry,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
-import { ShapeCache } from "@excalidraw/element";
+import { ShapeCache } from "@xiaobaidadada/element";
 
-import { isTextElement } from "@excalidraw/element";
+import { isTextElement } from "@xiaobaidadada/element";
 
 import type {
   ExcalidrawElement,
   ExcalidrawTextElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import type { ValueOf } from "@excalidraw/common/utility-types";
 
-import type { Scene } from "@excalidraw/element";
+import type { Scene } from "@xiaobaidadada/element";
 
 import { CascadiaFontFaces } from "./Cascadia";
 import { ComicShannsFontFaces } from "./ComicShanns";

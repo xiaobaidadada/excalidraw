@@ -1,4 +1,4 @@
-import { randomId } from "@excalidraw/common";
+import { randomId } from "@xiaobaidadada/common";
 
 import { atom } from "../../editor-jotai";
 

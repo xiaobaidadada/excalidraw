@@ -1,27 +1,27 @@
 /* eslint-disable no-lone-blocks */
-import { arrayToMap } from "@excalidraw/common";
+import { arrayToMap } from "@xiaobaidadada/common";
 
 import {
   InvalidFractionalIndexError,
   syncInvalidIndices,
   syncMovedIndices,
   validateFractionalIndices,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import { deepCopyElement } from "@excalidraw/element";
+import { deepCopyElement } from "@xiaobaidadada/element";
 
 import { API } from "@excalidraw/excalidraw/tests/helpers/api";
 
 import {
   generateKeyBetween,
   validateOrderKey,
-} from "@excalidraw/fractional-indexing";
+} from "@xiaobaidadada/fractional-indexing";
 
 import type {
   ElementsMap,
   ExcalidrawElement,
   FractionalIndex,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 describe("fractional index format validation", () => {
   it("should reject malformed base62 order keys", () => {

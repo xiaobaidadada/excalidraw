@@ -3,7 +3,7 @@ import {
   getDefaultAppState,
 } from "@excalidraw/excalidraw/appState";
 
-import type { ExcalidrawElement } from "@excalidraw/element/types";
+import type { ExcalidrawElement } from "@xiaobaidadada/element/types";
 import type { AppState } from "@excalidraw/excalidraw/types";
 
 import { STORAGE_KEYS } from "../app_constants";

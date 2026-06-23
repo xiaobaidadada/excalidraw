@@ -2,9 +2,9 @@ import fs from "fs";
 import path from "path";
 import util from "util";
 
-import { pointFrom, type LocalPoint, type Radians } from "@excalidraw/math";
+import { pointFrom, type LocalPoint, type Radians } from "@xiaobaidadada/math";
 
-import { DEFAULT_VERTICAL_ALIGN, ROUNDNESS, assertNever } from "@excalidraw/common";
+import { DEFAULT_VERTICAL_ALIGN, ROUNDNESS, assertNever } from "@xiaobaidadada/common";
 
 import {
   newArrowElement,
@@ -17,12 +17,12 @@ import {
   newLinearElement,
   newMagicFrameElement,
   newTextElement,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import { isUsingAdaptiveRadius, getSelectedElements } from "@excalidraw/element";
-import { selectGroupsForSelectedElements } from "@excalidraw/element";
+import { isUsingAdaptiveRadius, getSelectedElements } from "@xiaobaidadada/element";
+import { selectGroupsForSelectedElements } from "@xiaobaidadada/element";
 
-import { FONT_SIZES } from "@excalidraw/common";
+import { FONT_SIZES } from "@xiaobaidadada/common";
 
 import type {
   ExcalidrawElement,
@@ -38,7 +38,7 @@ import type {
   ExcalidrawElbowArrowElement,
   ExcalidrawArrowElement,
   FixedSegment,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import type { Mutable } from "@excalidraw/common/utility-types";
 

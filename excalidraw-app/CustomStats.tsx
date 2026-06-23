@@ -5,11 +5,11 @@ import {
   debounce,
   getVersion,
   nFormatter,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 import { t } from "@excalidraw/excalidraw/i18n";
 import { useEffect, useState } from "react";
 
-import type { NonDeletedExcalidrawElement } from "@excalidraw/element/types";
+import type { NonDeletedExcalidrawElement } from "@xiaobaidadada/element/types";
 import type { UIAppState } from "@excalidraw/excalidraw/types";
 
 import {

@@ -1,12 +1,12 @@
-import { pointFrom } from "@excalidraw/math";
+import { pointFrom } from "@xiaobaidadada/math";
 import { vi } from "vitest";
 
-import { DEFAULT_SIDEBAR, FONT_FAMILY, ROUNDNESS } from "@excalidraw/common";
+import { DEFAULT_SIDEBAR, FONT_FAMILY, ROUNDNESS } from "@xiaobaidadada/common";
 
-import { newElementWith } from "@excalidraw/element";
-import * as sizeHelpers from "@excalidraw/element";
+import { newElementWith } from "@xiaobaidadada/element";
+import * as sizeHelpers from "@xiaobaidadada/element";
 
-import type { LocalPoint } from "@excalidraw/math";
+import type { LocalPoint } from "@xiaobaidadada/math";
 
 import type {
   ExcalidrawArrowElement,
@@ -14,7 +14,7 @@ import type {
   ExcalidrawFreeDrawElement,
   ExcalidrawLinearElement,
   ExcalidrawTextElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 import type { NormalizedZoomValue } from "@excalidraw/excalidraw/types";
 
 import { API } from "../helpers/api";

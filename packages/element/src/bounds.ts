@@ -5,7 +5,7 @@ import {
   invariant,
   rescalePoints,
   sizeOf,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 import {
   degreesToRadians,
   lineSegment,
@@ -13,7 +13,7 @@ import {
   pointFrom,
   pointFromArray,
   pointRotateRads,
-} from "@excalidraw/math";
+} from "@xiaobaidadada/math";
 import { getCurvePathOps } from "@excalidraw/utils/shape";
 import { pointsOnBezierCurves } from "points-on-curve";
 
@@ -24,7 +24,7 @@ import type {
   LineSegment,
   LocalPoint,
   Radians,
-} from "@excalidraw/math";
+} from "@xiaobaidadada/math";
 import type { AppState } from "@excalidraw/excalidraw/types";
 import type { Mutable } from "@excalidraw/common/utility-types";
 

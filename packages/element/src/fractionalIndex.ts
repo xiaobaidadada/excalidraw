@@ -1,9 +1,9 @@
-import { arrayToMap } from "@excalidraw/common";
+import { arrayToMap } from "@xiaobaidadada/common";
 
 import {
   validateOrderKey,
   generateNKeysBetween,
-} from "@excalidraw/fractional-indexing";
+} from "@xiaobaidadada/fractional-indexing";
 
 import { mutateElement, newElementWith } from "./mutateElement";
 import { getBoundTextElement } from "./textElement";

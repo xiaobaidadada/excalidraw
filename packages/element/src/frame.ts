@@ -1,9 +1,9 @@
-import { arrayToMap } from "@excalidraw/common";
+import { arrayToMap } from "@xiaobaidadada/common";
 import {
   isPointWithinBounds,
   pointFrom,
   segmentsIntersectAt,
-} from "@excalidraw/math";
+} from "@xiaobaidadada/math";
 
 import type {
   AppClassProperties,

@@ -7,20 +7,20 @@ import {
   isDevEnv,
   isTestEnv,
   toArray,
-} from "@excalidraw/common";
-import { isNonDeletedElement } from "@excalidraw/element";
-import { isFrameLikeElement } from "@excalidraw/element";
-import { getElementsInGroup } from "@excalidraw/element";
+} from "@xiaobaidadada/common";
+import { isNonDeletedElement } from "@xiaobaidadada/element";
+import { isFrameLikeElement } from "@xiaobaidadada/element";
+import { getElementsInGroup } from "@xiaobaidadada/element";
 
 import {
   syncInvalidIndices,
   syncMovedIndices,
   validateFractionalIndices,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import { getSelectedElements } from "@excalidraw/element";
+import { getSelectedElements } from "@xiaobaidadada/element";
 
-import { mutateElement, type ElementUpdate } from "@excalidraw/element";
+import { mutateElement, type ElementUpdate } from "@xiaobaidadada/element";
 
 import type {
   ExcalidrawElement,
@@ -32,7 +32,7 @@ import type {
   NonDeletedSceneElementsMap,
   OrderedExcalidrawElement,
   Ordered,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import type {
   Assert,

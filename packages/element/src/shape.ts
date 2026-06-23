@@ -15,7 +15,7 @@ import {
   pointDistance,
   type LocalPoint,
   pointRotateRads,
-} from "@excalidraw/math";
+} from "@xiaobaidadada/math";
 import {
   ROUGHNESS,
   THEME,
@@ -24,11 +24,11 @@ import {
   COLOR_PALETTE,
   LINE_POLYGON_POINT_MERGE_DISTANCE,
   applyDarkModeFilter,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import { RoughGenerator } from "roughjs/bin/generator";
 
-import type { GlobalPoint } from "@excalidraw/math";
+import type { GlobalPoint } from "@xiaobaidadada/math";
 
 import type { Mutable } from "@excalidraw/common/utility-types";
 

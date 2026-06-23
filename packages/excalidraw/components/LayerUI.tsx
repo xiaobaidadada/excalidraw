@@ -8,15 +8,15 @@ import {
   arrayToMap,
   capitalizeString,
   isShallowEqual,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
-import { mutateElement } from "@excalidraw/element";
+import { mutateElement } from "@xiaobaidadada/element";
 
-import { showSelectedShapeActions } from "@excalidraw/element";
+import { showSelectedShapeActions } from "@xiaobaidadada/element";
 
-import { ShapeCache } from "@excalidraw/element";
+import { ShapeCache } from "@xiaobaidadada/element";
 
-import type { NonDeletedExcalidrawElement } from "@excalidraw/element/types";
+import type { NonDeletedExcalidrawElement } from "@xiaobaidadada/element/types";
 
 import { actionToggleStats } from "../actions";
 import { trackEvent } from "../analytics";

@@ -1,8 +1,8 @@
-import { average } from "@excalidraw/math";
+import { average } from "@xiaobaidadada/math";
 
-import type { GlobalCoord } from "@excalidraw/math";
+import type { GlobalCoord } from "@xiaobaidadada/math";
 
-import type { FontFamilyValues, FontString } from "@excalidraw/element/types";
+import type { FontFamilyValues, FontString } from "@xiaobaidadada/element/types";
 
 import type {
   ActiveTool,

@@ -1,6 +1,6 @@
-import { KEYS } from "@excalidraw/common";
+import { KEYS } from "@xiaobaidadada/common";
 
-import { CaptureUpdateAction } from "@excalidraw/element";
+import { CaptureUpdateAction } from "@xiaobaidadada/element";
 
 import { HelpIconThin } from "../components/icons";
 

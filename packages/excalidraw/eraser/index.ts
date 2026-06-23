@@ -1,4 +1,4 @@
-import { arrayToMap, easeOut, THEME } from "@excalidraw/common";
+import { arrayToMap, easeOut, THEME } from "@xiaobaidadada/common";
 
 import {
   computeBoundTextPosition,
@@ -13,25 +13,25 @@ import {
   isFreeDrawElement,
   isLineElement,
   isPointInElement,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 import {
   lineSegment,
   lineSegmentsDistance,
   pointFrom,
   polygon,
   polygonIncludesPointNonZero,
-} from "@excalidraw/math";
+} from "@xiaobaidadada/math";
 
-import { getElementsInGroup } from "@excalidraw/element";
+import { getElementsInGroup } from "@xiaobaidadada/element";
 
-import { shouldTestInside } from "@excalidraw/element";
-import { hasBoundTextElement, isBoundToContainer } from "@excalidraw/element";
-import { getBoundTextElementId } from "@excalidraw/element";
+import { shouldTestInside } from "@xiaobaidadada/element";
+import { hasBoundTextElement, isBoundToContainer } from "@xiaobaidadada/element";
+import { getBoundTextElementId } from "@xiaobaidadada/element";
 
-import type { Bounds } from "@excalidraw/common";
+import type { Bounds } from "@xiaobaidadada/common";
 
-import type { GlobalPoint, LineSegment } from "@excalidraw/math/types";
-import type { ElementsMap, ExcalidrawElement } from "@excalidraw/element/types";
+import type { GlobalPoint, LineSegment } from "@xiaobaidadada/math/types";
+import type { ElementsMap, ExcalidrawElement } from "@xiaobaidadada/element/types";
 
 import { AnimatedTrail } from "../animatedTrail";
 

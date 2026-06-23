@@ -1,4 +1,4 @@
-import { pointFrom } from "@excalidraw/math";
+import { pointFrom } from "@xiaobaidadada/math";
 
 import {
   FONT_FAMILY,
@@ -6,15 +6,15 @@ import {
   getFontString,
   getLineHeight,
   ROUGHNESS,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import {
   measureText,
   newLinearElement,
   newTextElement,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import type { LocalPoint } from "@excalidraw/math";
+import type { LocalPoint } from "@xiaobaidadada/math";
 
 import {
   BAR_GAP,

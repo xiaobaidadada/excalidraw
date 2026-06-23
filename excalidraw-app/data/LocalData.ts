@@ -15,7 +15,7 @@ import {
   CANVAS_SEARCH_TAB,
   DEFAULT_SIDEBAR,
   debounce,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 import {
   createStore,
   entries,
@@ -26,11 +26,11 @@ import {
   get,
 } from "idb-keyval";
 
-import { getNonDeletedElements } from "@excalidraw/element";
+import { getNonDeletedElements } from "@xiaobaidadada/element";
 
 import type { LibraryPersistedData } from "@excalidraw/excalidraw/data/library";
 import type { ImportedDataState } from "@excalidraw/excalidraw/data/types";
-import type { ExcalidrawElement, FileId } from "@excalidraw/element/types";
+import type { ExcalidrawElement, FileId } from "@xiaobaidadada/element/types";
 import type {
   AppState,
   BinaryFileData,

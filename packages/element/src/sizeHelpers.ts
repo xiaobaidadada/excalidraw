@@ -1,15 +1,15 @@
 import {
   SHIFT_LOCKING_ANGLE,
   viewportCoordsToSceneCoords,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 import {
   normalizeRadians,
   radiansBetweenAngles,
   radiansDifference,
   type Radians,
-} from "@excalidraw/math";
+} from "@xiaobaidadada/math";
 
-import { pointsEqual } from "@excalidraw/math";
+import { pointsEqual } from "@xiaobaidadada/math";
 
 import type { AppState, Offsets, Zoom } from "@excalidraw/excalidraw/types";
 

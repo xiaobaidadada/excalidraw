@@ -1,4 +1,4 @@
-import { promiseTry, LOCAL_FONT_PROTOCOL } from "@excalidraw/common";
+import { promiseTry, LOCAL_FONT_PROTOCOL } from "@xiaobaidadada/common";
 
 import { subsetWoff2GlyphsByCodepoints } from "../subset/subset-main";
 

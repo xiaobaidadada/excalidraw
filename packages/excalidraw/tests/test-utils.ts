@@ -9,11 +9,11 @@ import {
 } from "@testing-library/react";
 import ansi from "ansicolor";
 
-import { ORIG_ID, arrayToMap } from "@excalidraw/common";
+import { ORIG_ID, arrayToMap } from "@xiaobaidadada/common";
 
-import { getSelectedElements } from "@excalidraw/element";
+import { getSelectedElements } from "@xiaobaidadada/element";
 
-import type { ExcalidrawElement } from "@excalidraw/element/types";
+import type { ExcalidrawElement } from "@xiaobaidadada/element/types";
 
 import type { AllPossibleKeys } from "@excalidraw/common/utility-types";
 

@@ -1,11 +1,11 @@
-import { throttleRAF } from "@excalidraw/common";
+import { throttleRAF } from "@xiaobaidadada/common";
 
 import {
   getTargetFrame,
   isInvisiblySmallElement,
   renderElement,
   shouldApplyFrameClip,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
 import { bootstrapCanvas, getNormalizedCanvasDimensions } from "./helpers";
 

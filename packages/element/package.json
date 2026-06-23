@@ -1,6 +1,6 @@
 {
-  "name": "@excalidraw/element",
-  "version": "0.18.0",
+  "name": "@xiaobaidadada/element",
+  "version": "0.18.8",
   "type": "module",
   "types": "./dist/types/element/src/index.d.ts",
   "main": "./dist/prod/index.js",
@@ -60,11 +60,12 @@
   "repository": "https://github.com/excalidraw/excalidraw",
   "scripts": {
     "gen:types": "rimraf types && tsc",
-    "build:esm": "rimraf dist && node ../../scripts/buildBase.js && yarn gen:types"
+    "build:esm": "rimraf dist && node ../../scripts/buildBase.js && yarn gen:types",
+    "build:esm-npm": "rimraf dist && node ../../scripts/buildBase.js && npm run gen:types"
   },
   "dependencies": {
-    "@excalidraw/common": "0.18.0",
-    "@excalidraw/math": "0.18.0",
-    "@excalidraw/fractional-indexing": "3.3.0"
+    "@xiaobaidadada/common": "0.18.8",
+    "@xiaobaidadada/math": "0.18.8",
+    "@xiaobaidadada/fractional-indexing": "0.18.8"
   }
 }

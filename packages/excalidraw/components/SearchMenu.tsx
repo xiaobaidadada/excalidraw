@@ -1,4 +1,4 @@
-import { round } from "@excalidraw/math";
+import { round } from "@xiaobaidadada/math";
 import clsx from "clsx";
 import debounce from "lodash.debounce";
 import { Fragment, memo, useEffect, useMemo, useRef, useState } from "react";
@@ -9,28 +9,28 @@ import {
   FONT_FAMILY,
   FRAME_STYLE,
   getLineHeight,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
-import { isElementCompletelyInViewport } from "@excalidraw/element";
+import { isElementCompletelyInViewport } from "@xiaobaidadada/element";
 
-import { measureText } from "@excalidraw/element";
+import { measureText } from "@xiaobaidadada/element";
 
 import {
   KEYS,
   randomInteger,
   addEventListener,
   getFontString,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
-import { newTextElement } from "@excalidraw/element";
-import { isTextElement, isFrameLikeElement } from "@excalidraw/element";
+import { newTextElement } from "@xiaobaidadada/element";
+import { isTextElement, isFrameLikeElement } from "@xiaobaidadada/element";
 
-import { getDefaultFrameName } from "@excalidraw/element/frame";
+import { getDefaultFrameName } from "@xiaobaidadada/element/frame";
 
 import type {
   ExcalidrawFrameLikeElement,
   ExcalidrawTextElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import { atom, useAtom } from "../editor-jotai";
 

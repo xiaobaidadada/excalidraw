@@ -1,5 +1,5 @@
-import { pointDistance, pointFrom, type GlobalPoint } from "@excalidraw/math";
-import { invariant } from "@excalidraw/common";
+import { pointDistance, pointFrom, type GlobalPoint } from "@xiaobaidadada/math";
+import { invariant } from "@xiaobaidadada/common";
 
 import type { AppState, NullableGridSize } from "@excalidraw/excalidraw/types";
 

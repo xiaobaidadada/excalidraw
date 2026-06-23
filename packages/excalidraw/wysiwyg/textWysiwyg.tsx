@@ -11,18 +11,18 @@ import {
   MIME_TYPES,
   applyDarkModeFilter,
   isRTL,
-} from "@excalidraw/common";
-import { pointFrom, pointRotateRads, type Radians } from "@excalidraw/math";
+} from "@xiaobaidadada/common";
+import { pointFrom, pointRotateRads, type Radians } from "@xiaobaidadada/math";
 
 import {
   getTextFromElements,
   originalContainerCache,
   updateBoundElements,
   updateOriginalContainerCache,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import { LinearElementEditor } from "@excalidraw/element";
-import { bumpVersion } from "@excalidraw/element";
+import { LinearElementEditor } from "@xiaobaidadada/element";
+import { bumpVersion } from "@xiaobaidadada/element";
 import {
   getBoundTextElementId,
   getContainerElement,
@@ -33,25 +33,25 @@ import {
   computeContainerDimensionForBoundText,
   computeBoundTextPosition,
   getBoundTextElement,
-} from "@excalidraw/element";
-import { getTextWidth } from "@excalidraw/element";
-import { getLineHeightInPx } from "@excalidraw/element";
-import { getLineWidth } from "@excalidraw/element";
-import { normalizeText } from "@excalidraw/element";
-import { wrapText } from "@excalidraw/element";
-import { getWrappedTextLines } from "@excalidraw/element";
+} from "@xiaobaidadada/element";
+import { getTextWidth } from "@xiaobaidadada/element";
+import { getLineHeightInPx } from "@xiaobaidadada/element";
+import { getLineWidth } from "@xiaobaidadada/element";
+import { normalizeText } from "@xiaobaidadada/element";
+import { wrapText } from "@xiaobaidadada/element";
+import { getWrappedTextLines } from "@xiaobaidadada/element";
 import {
   isArrowElement,
   isBoundToContainer,
   isTextElement,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
 import type {
   ExcalidrawElement,
   ExcalidrawLinearElement,
   ExcalidrawTextElementWithContainer,
   ExcalidrawTextElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import { actionSaveToActiveFile } from "../actions";
 

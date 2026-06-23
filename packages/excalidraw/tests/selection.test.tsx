@@ -1,13 +1,13 @@
 import React from "react";
 import { vi } from "vitest";
 
-import { KEYS, ROUNDNESS, arrayToMap, reseed } from "@excalidraw/common";
+import { KEYS, ROUNDNESS, arrayToMap, reseed } from "@xiaobaidadada/common";
 import {
   getElementBounds,
   getElementLineSegments,
   getElementsWithinSelection,
-} from "@excalidraw/element";
-import { pointFrom, pointRotateRads, type LocalPoint } from "@excalidraw/math";
+} from "@xiaobaidadada/element";
+import { pointFrom, pointRotateRads, type LocalPoint } from "@xiaobaidadada/math";
 
 import { SHAPES } from "../components/shapes";
 

@@ -8,7 +8,7 @@ import {
   KEYS,
   capitalizeString,
   isWritableElement,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import type { MarkRequired } from "@excalidraw/common/utility-types";
 

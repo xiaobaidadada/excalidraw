@@ -1,6 +1,6 @@
 {
-  "name": "@excalidraw/utils",
-  "version": "0.1.2",
+  "name": "@xiaobaidadada/utils",
+  "version": "0.18.8",
   "type": "module",
   "types": "./dist/types/utils/src/index.d.ts",
   "main": "./dist/prod/index.js",
@@ -69,6 +69,7 @@
   "repository": "https://github.com/excalidraw/excalidraw",
   "scripts": {
     "gen:types": "rimraf types && tsc",
-    "build:esm": "rimraf dist && node ../../scripts/buildUtils.js && yarn gen:types"
+    "build:esm": "rimraf dist && node ../../scripts/buildUtils.js && yarn gen:types",
+    "build:esm-npm": "rimraf dist && node ../../scripts/buildUtils.js && npm run gen:types"
   }
 }

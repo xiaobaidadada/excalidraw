@@ -1,4 +1,4 @@
-import { findLastIndex, randomId } from "@excalidraw/common";
+import { findLastIndex, randomId } from "@xiaobaidadada/common";
 
 import type { LLMMessage, TChat } from "../types";
 

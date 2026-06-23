@@ -1,32 +1,32 @@
-import { pointFrom, pointRotateRads } from "@excalidraw/math";
+import { pointFrom, pointRotateRads } from "@xiaobaidadada/math";
 
 import {
   getBoundTextElement,
   isBindingElement,
   unbindBindingElement,
-} from "@excalidraw/element";
-import { isFrameLikeElement } from "@excalidraw/element";
+} from "@xiaobaidadada/element";
+import { isFrameLikeElement } from "@xiaobaidadada/element";
 
 import {
   getSelectedGroupIds,
   getElementsInGroup,
   isInGroup,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import { getFrameChildren } from "@excalidraw/element";
+import { getFrameChildren } from "@xiaobaidadada/element";
 
-import { updateBindings } from "@excalidraw/element";
-import { DRAGGING_THRESHOLD } from "@excalidraw/common";
+import { updateBindings } from "@xiaobaidadada/element";
+import { DRAGGING_THRESHOLD } from "@xiaobaidadada/common";
 
-import type { Radians } from "@excalidraw/math";
+import type { Radians } from "@xiaobaidadada/math";
 
 import type {
   ElementsMap,
   ExcalidrawElement,
   NonDeletedExcalidrawElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
-import type { Scene } from "@excalidraw/element";
+import type { Scene } from "@xiaobaidadada/element";
 
 import type { AppState } from "../../types";
 

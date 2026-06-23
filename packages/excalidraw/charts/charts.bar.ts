@@ -1,6 +1,6 @@
-import { isDevEnv } from "@excalidraw/common";
+import { isDevEnv } from "@xiaobaidadada/common";
 
-import { newElement } from "@excalidraw/element";
+import { newElement } from "@xiaobaidadada/element";
 
 import { commonProps } from "./charts.constants";
 import {

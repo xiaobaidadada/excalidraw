@@ -2,9 +2,9 @@ import {
   getCommonFrameId,
   getFrameChildrenInsertionIndex,
   isElementInViewport,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import { arrayToMap, memoize, toBrandedType } from "@excalidraw/common";
+import { arrayToMap, memoize, toBrandedType } from "@xiaobaidadada/common";
 
 import type {
   ExcalidrawElement,
@@ -12,9 +12,9 @@ import type {
   NonDeleted,
   NonDeletedElementsMap,
   NonDeletedExcalidrawElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
-import type { Scene } from "@excalidraw/element";
+import type { Scene } from "@xiaobaidadada/element";
 
 import { renderStaticSceneThrottled } from "../renderer/staticScene";
 

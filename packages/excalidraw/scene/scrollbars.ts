@@ -1,6 +1,6 @@
-import { getGlobalCSSVariable } from "@excalidraw/common";
+import { getGlobalCSSVariable } from "@xiaobaidadada/common";
 
-import { getCommonBounds } from "@excalidraw/element";
+import { getCommonBounds } from "@xiaobaidadada/element";
 
 import { getLanguage } from "../i18n";
 

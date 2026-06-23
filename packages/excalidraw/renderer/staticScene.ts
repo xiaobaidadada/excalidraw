@@ -3,30 +3,30 @@ import {
   FRAME_STYLE,
   THEME,
   throttleRAF,
-} from "@excalidraw/common";
-import { isElementLink } from "@excalidraw/element";
-import { createPlaceholderEmbeddableLabel } from "@excalidraw/element";
-import { getBoundTextElement } from "@excalidraw/element";
+} from "@xiaobaidadada/common";
+import { isElementLink } from "@xiaobaidadada/element";
+import { createPlaceholderEmbeddableLabel } from "@xiaobaidadada/element";
+import { getBoundTextElement } from "@xiaobaidadada/element";
 import {
   isEmbeddableElement,
   isIframeLikeElement,
   isTextElement,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 import {
   elementOverlapsWithFrame,
   getTargetFrame,
   shouldApplyFrameClip,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import { renderElement } from "@excalidraw/element";
+import { renderElement } from "@xiaobaidadada/element";
 
-import { getElementAbsoluteCoords } from "@excalidraw/element";
+import { getElementAbsoluteCoords } from "@xiaobaidadada/element";
 
 import type {
   ElementsMap,
   ExcalidrawFrameLikeElement,
   NonDeletedExcalidrawElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import {
   EXTERNAL_LINK_IMG,

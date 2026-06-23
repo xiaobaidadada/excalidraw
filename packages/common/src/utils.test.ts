@@ -2,7 +2,7 @@ import {
   isTransparent,
   mapFind,
   reduceToCommonValue,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 import { vi } from "vitest";
 
 // Import directly to avoid the @excalidraw/common throttleRAF mock from setupTests.ts.

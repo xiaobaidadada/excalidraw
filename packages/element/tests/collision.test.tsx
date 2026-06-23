@@ -1,5 +1,5 @@
-import { arrayToMap, reseed } from "@excalidraw/common";
-import { type GlobalPoint, type LocalPoint, pointFrom } from "@excalidraw/math";
+import { arrayToMap, reseed } from "@xiaobaidadada/common";
+import { type GlobalPoint, type LocalPoint, pointFrom } from "@xiaobaidadada/math";
 import { Excalidraw } from "@excalidraw/excalidraw";
 import { API } from "@excalidraw/excalidraw/tests/helpers/api";
 import { UI } from "@excalidraw/excalidraw/tests/helpers/ui";

@@ -10,9 +10,9 @@ import {
   getFontString,
   getUpdatedTimestamp,
   getLineHeight,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
-import type { Radians } from "@excalidraw/math";
+import type { Radians } from "@xiaobaidadada/math";
 
 import type { MarkOptional, Merge } from "@excalidraw/common/utility-types";
 

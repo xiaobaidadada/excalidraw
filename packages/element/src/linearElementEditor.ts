@@ -9,7 +9,7 @@ import {
   vectorFromPoint,
   curveLength,
   curvePointAtLength,
-} from "@excalidraw/math";
+} from "@xiaobaidadada/math";
 
 import { getCurvePathOps } from "@excalidraw/utils/shape";
 
@@ -21,7 +21,7 @@ import {
   invariant,
   isShallowEqual,
   getFeatureFlag,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import {
   deconstructLinearOrFreeDrawElement,
@@ -30,9 +30,9 @@ import {
   moveArrowAboveBindable,
   projectFixedPointOntoDiagonal,
   type Store,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import type { Radians } from "@excalidraw/math";
+import type { Radians } from "@xiaobaidadada/math";
 
 import type {
   AppState,
@@ -42,7 +42,7 @@ import type {
   NullableGridSize,
   Zoom,
 } from "@excalidraw/excalidraw/types";
-import type { Bounds } from "@excalidraw/common";
+import type { Bounds } from "@xiaobaidadada/common";
 
 import {
   calculateFixedPointForNonElbowArrowBinding,

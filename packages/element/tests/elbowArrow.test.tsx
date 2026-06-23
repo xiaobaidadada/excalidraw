@@ -1,5 +1,5 @@
-import { ARROW_TYPE } from "@excalidraw/common";
-import { pointFrom } from "@excalidraw/math";
+import { ARROW_TYPE } from "@xiaobaidadada/common";
+import { pointFrom } from "@xiaobaidadada/math";
 import { Excalidraw } from "@excalidraw/excalidraw";
 import { actionSelectAll } from "@excalidraw/excalidraw/actions";
 import { actionDuplicateSelection } from "@excalidraw/excalidraw/actions/actionDuplicateSelection";
@@ -13,9 +13,9 @@ import {
   render,
 } from "@excalidraw/excalidraw/tests/test-utils";
 import "@excalidraw/utils/test-utils";
-import { bindBindingElement } from "@excalidraw/element";
+import { bindBindingElement } from "@xiaobaidadada/element";
 
-import type { LocalPoint } from "@excalidraw/math";
+import type { LocalPoint } from "@xiaobaidadada/math";
 
 import { Scene } from "../src/Scene";
 

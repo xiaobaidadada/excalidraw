@@ -1,6 +1,6 @@
 {
-  "name": "@excalidraw/math",
-  "version": "0.18.0",
+  "name": "@xiaobaidadada/math",
+  "version": "0.18.8",
   "type": "module",
   "types": "./dist/types/math/src/index.d.ts",
   "main": "./dist/prod/index.js",
@@ -58,9 +58,10 @@
   "repository": "https://github.com/excalidraw/excalidraw",
   "scripts": {
     "gen:types": "rimraf types && tsc",
-    "build:esm": "rimraf dist && node ../../scripts/buildBase.js && yarn gen:types"
+    "build:esm": "rimraf dist && node ../../scripts/buildBase.js && yarn gen:types",
+    "build:esm-npm": "rimraf dist && node ../../scripts/buildBase.js && npm run gen:types"
   },
   "dependencies": {
-    "@excalidraw/common": "0.18.0"
+    "@xiaobaidadada/common": "0.18.8"
   }
 }

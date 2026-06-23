@@ -7,14 +7,14 @@ import React, {
   type KeyboardEventHandler,
 } from "react";
 
-import { type FontFamilyValues } from "@excalidraw/element/types";
+import { type FontFamilyValues } from "@xiaobaidadada/element/types";
 
 import {
   arrayToList,
   debounce,
   FONT_FAMILY,
   getFontFamilyString,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import type { ValueOf } from "@excalidraw/common/utility-types";
 

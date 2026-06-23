@@ -4,7 +4,7 @@ import {
   getGridPoint,
   getFontString,
   DRAGGING_THRESHOLD,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import type {
   AppState,
@@ -13,7 +13,7 @@ import type {
   PointerDownState,
 } from "@excalidraw/excalidraw/types";
 
-import type { NonDeletedExcalidrawElement } from "@excalidraw/element/types";
+import type { NonDeletedExcalidrawElement } from "@xiaobaidadada/element/types";
 
 import { unbindBindingElement, updateBoundElements } from "./binding";
 import { getCommonBounds } from "./bounds";

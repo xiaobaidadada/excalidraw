@@ -4,17 +4,17 @@ import {
   applyDarkModeFilter,
   FONT_FAMILY,
   FRAME_STYLE,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
-import { pointFrom } from "@excalidraw/math";
+import { pointFrom } from "@xiaobaidadada/math";
 
 import type {
   ExcalidrawTextElement,
   FractionalIndex,
   NonDeletedExcalidrawElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
-import type { LocalPoint } from "@excalidraw/math";
+import type { LocalPoint } from "@xiaobaidadada/math";
 
 import { prepareElementsForExport } from "../../data";
 import * as exportUtils from "../../scene/export";

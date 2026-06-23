@@ -11,7 +11,7 @@ import {
   DEFAULT_IMAGE_OPTIONS,
   DEFAULT_UI_OPTIONS,
   isShallowEqual,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import App, {
   ExcalidrawAPIContext,
@@ -312,10 +312,10 @@ export {
   hashElementsVersion,
   hashString,
   getNonDeletedElements,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-export { getTextFromElements } from "@excalidraw/element";
-export { isInvisiblySmallElement } from "@excalidraw/element";
+export { getTextFromElements } from "@xiaobaidadada/element";
+export { isInvisiblySmallElement } from "@xiaobaidadada/element";
 
 export { defaultLang, useI18n, languages } from "./i18n";
 export {
@@ -341,7 +341,7 @@ export {
   loadLibraryFromBlob,
 } from "./data/blob";
 export { mergeLibraryItems, getLibraryItemsHash } from "./data/library";
-export { isLinearElement } from "@excalidraw/element";
+export { isLinearElement } from "@xiaobaidadada/element";
 
 export {
   FONT_FAMILY,
@@ -355,15 +355,15 @@ export {
   viewportCoordsToSceneCoords,
   getFormFactor,
   throttleRAF,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 export {
   mutateElement,
   newElementWith,
   bumpVersion,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-export { CaptureUpdateAction } from "@excalidraw/element";
+export { CaptureUpdateAction } from "@xiaobaidadada/element";
 
 export { parseLibraryTokensFromUrl, useHandleLibrary } from "./data/library";
 
@@ -398,17 +398,17 @@ export {
   getCommonBounds,
   getVisibleSceneBounds,
   convertToExcalidrawElements,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-export { elementsOverlappingBBox } from "@excalidraw/element";
+export { elementsOverlappingBBox } from "@xiaobaidadada/element";
 
 export { DiagramToCodePlugin } from "./components/DiagramToCodePlugin/DiagramToCodePlugin";
 export { getDataURL } from "./data/blob";
-export { isElementLink } from "@excalidraw/element";
+export { isElementLink } from "@xiaobaidadada/element";
 
 export { Fonts } from "./fonts/Fonts";
 
-export { setCustomTextMetricsProvider } from "@excalidraw/element";
+export { setCustomTextMetricsProvider } from "@xiaobaidadada/element";
 
 export { CommandPalette } from "./components/CommandPalette/CommandPalette";
 

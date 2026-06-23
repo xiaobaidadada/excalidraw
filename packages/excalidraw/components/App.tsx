@@ -15,7 +15,7 @@ import {
   vectorSubtract,
   vectorDot,
   vectorNormalize,
-} from "@excalidraw/math";
+} from "@xiaobaidadada/math";
 
 import {
   COLOR_PALETTE,
@@ -109,7 +109,7 @@ import {
   setDesktopUIMode,
   isSelectionLikeTool,
   oneOf,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import {
   getObservedAppState,
@@ -261,9 +261,9 @@ import {
   getActiveTextElement,
   isEligibleFrameChildType,
   getBindingStrategyForDraggingBindingElementEndpoints,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import type { GlobalPoint, LocalPoint, Radians } from "@excalidraw/math";
+import type { GlobalPoint, LocalPoint, Radians } from "@xiaobaidadada/math";
 
 import type {
   ExcalidrawElement,
@@ -289,7 +289,7 @@ import type {
   ExcalidrawElbowArrowElement,
   SceneElementsMap,
   ExcalidrawBindableElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import type { Mutable, ValueOf } from "@excalidraw/common/utility-types";
 

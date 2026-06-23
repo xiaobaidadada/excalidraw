@@ -6,18 +6,18 @@ import {
   type GlobalPoint,
   type LocalPoint,
   type LineSegment,
-} from "@excalidraw/math";
-import { type Bounds, isBounds } from "@excalidraw/common";
+} from "@xiaobaidadada/math";
+import { type Bounds, isBounds } from "@xiaobaidadada/common";
 import {
   getElementBounds,
   intersectElementWithLineSegment,
   isFreeDrawElement,
   isLinearElement,
   isPathALoop,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import type { ElementsMap, ExcalidrawElement } from "@excalidraw/element/types";
-import type { Curve } from "@excalidraw/math";
+import type { ElementsMap, ExcalidrawElement } from "@xiaobaidadada/element/types";
+import type { Curve } from "@xiaobaidadada/math";
 
 // The global data holder to collect the debug operations
 declare global {

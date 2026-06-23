@@ -6,24 +6,24 @@ import {
   isMemberOf,
   isPromiseLike,
   EVENT,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
-import { mutateElement } from "@excalidraw/element";
-import { deepCopyElement } from "@excalidraw/element";
+import { mutateElement } from "@xiaobaidadada/element";
+import { deepCopyElement } from "@xiaobaidadada/element";
 import {
   isFrameLikeElement,
   isInitializedImageElement,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import { getContainingFrame } from "@excalidraw/element";
+import { getContainingFrame } from "@xiaobaidadada/element";
 
 import type { ValueOf } from "@excalidraw/common/utility-types";
 
-import type { IMAGE_MIME_TYPES, STRING_MIME_TYPES } from "@excalidraw/common";
+import type { IMAGE_MIME_TYPES, STRING_MIME_TYPES } from "@xiaobaidadada/common";
 import type {
   ExcalidrawElement,
   NonDeletedExcalidrawElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import { ExcalidrawError } from "./errors";
 import {

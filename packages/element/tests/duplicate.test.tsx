@@ -1,11 +1,11 @@
-import { pointFrom } from "@excalidraw/math";
+import { pointFrom } from "@xiaobaidadada/math";
 
 import {
   FONT_FAMILY,
   ORIG_ID,
   ROUNDNESS,
   isPrimitive,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import { Excalidraw, mutateElement } from "@excalidraw/excalidraw";
 
@@ -22,7 +22,7 @@ import {
   render,
 } from "@excalidraw/excalidraw/tests/test-utils";
 
-import type { LocalPoint } from "@excalidraw/math";
+import type { LocalPoint } from "@xiaobaidadada/math";
 
 import { duplicateElement, duplicateElements } from "../src/duplicate";
 

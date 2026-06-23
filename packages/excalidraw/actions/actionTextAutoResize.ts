@@ -1,13 +1,13 @@
-import { getFontString } from "@excalidraw/common";
+import { getFontString } from "@xiaobaidadada/common";
 
-import { isExcalidrawElement, newElementWith } from "@excalidraw/element";
-import { measureText } from "@excalidraw/element";
+import { isExcalidrawElement, newElementWith } from "@xiaobaidadada/element";
+import { measureText } from "@xiaobaidadada/element";
 
-import { isTextElement } from "@excalidraw/element";
+import { isTextElement } from "@xiaobaidadada/element";
 
-import { CaptureUpdateAction } from "@excalidraw/element";
+import { CaptureUpdateAction } from "@xiaobaidadada/element";
 
-import type { ExcalidrawElement } from "@excalidraw/element/types";
+import type { ExcalidrawElement } from "@xiaobaidadada/element/types";
 
 import { getSelectedElements } from "../scene";
 

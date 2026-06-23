@@ -1,4 +1,4 @@
-import { KEYS, reseed } from "@excalidraw/common";
+import { KEYS, reseed } from "@xiaobaidadada/common";
 
 import { Excalidraw } from "@excalidraw/excalidraw";
 

@@ -8,9 +8,9 @@ import {
   getFontString,
   isProdEnv,
   invariant,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
-import { pointFrom, pointRotateRads, type Radians } from "@excalidraw/math";
+import { pointFrom, pointRotateRads, type Radians } from "@xiaobaidadada/math";
 
 import type { AppState } from "@excalidraw/excalidraw/types";
 

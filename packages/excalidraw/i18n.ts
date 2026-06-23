@@ -1,4 +1,4 @@
-import { isDevEnv } from "@excalidraw/common";
+import { isDevEnv } from "@xiaobaidadada/common";
 
 import type { NestedKeyOf } from "@excalidraw/common/utility-types";
 

@@ -3,11 +3,11 @@ import {
   isSomeElementSelected,
   makeNextSelectedElementIds,
   selectGroupsForSelectedElements,
-} from "@excalidraw/element";
-import { CaptureUpdateAction } from "@excalidraw/element";
-import { KEYS, isWritableElement, updateActiveTool } from "@excalidraw/common";
+} from "@xiaobaidadada/element";
+import { CaptureUpdateAction } from "@xiaobaidadada/element";
+import { KEYS, isWritableElement, updateActiveTool } from "@xiaobaidadada/common";
 
-import type { GroupId } from "@excalidraw/element/types";
+import type { GroupId } from "@xiaobaidadada/element/types";
 
 import { register } from "./register";
 

@@ -8,19 +8,19 @@ import {
   IV_LENGTH_BYTES,
 } from "@excalidraw/excalidraw/data/encryption";
 import { serializeAsJSON } from "@excalidraw/excalidraw/data/json";
-import { isInvisiblySmallElement } from "@excalidraw/element";
-import { isInitializedImageElement } from "@excalidraw/element";
+import { isInvisiblySmallElement } from "@xiaobaidadada/element";
+import { isInitializedImageElement } from "@xiaobaidadada/element";
 import { t } from "@excalidraw/excalidraw/i18n";
-import { bytesToHexString } from "@excalidraw/common";
+import { bytesToHexString } from "@xiaobaidadada/common";
 
-import type { UserIdleState } from "@excalidraw/common";
+import type { UserIdleState } from "@xiaobaidadada/common";
 import type { ImportedDataState } from "@excalidraw/excalidraw/data/types";
-import type { SceneBounds } from "@excalidraw/element";
+import type { SceneBounds } from "@xiaobaidadada/element";
 import type {
   ExcalidrawElement,
   FileId,
   OrderedExcalidrawElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 import type {
   AppState,
   BinaryFileData,

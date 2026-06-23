@@ -1,4 +1,4 @@
-import { isDarwin } from "@excalidraw/common";
+import { isDarwin } from "@xiaobaidadada/common";
 
 import type { SubtypeOf } from "@excalidraw/common/utility-types";
 

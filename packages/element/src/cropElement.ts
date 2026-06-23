@@ -11,7 +11,7 @@ import {
   pointFromVector,
   clamp,
   isCloseTo,
-} from "@excalidraw/math";
+} from "@xiaobaidadada/math";
 import { type Point } from "points-on-curve";
 
 import {

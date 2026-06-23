@@ -10,37 +10,37 @@ import {
   getVerticalOffset,
   applyDarkModeFilter,
   MIME_TYPES,
-} from "@excalidraw/common";
-import { normalizeLink, toValidURL } from "@excalidraw/common";
-import { hashString } from "@excalidraw/element";
-import { getUncroppedWidthAndHeight } from "@excalidraw/element";
+} from "@xiaobaidadada/common";
+import { normalizeLink, toValidURL } from "@xiaobaidadada/common";
+import { hashString } from "@xiaobaidadada/element";
+import { getUncroppedWidthAndHeight } from "@xiaobaidadada/element";
 import {
   createPlaceholderEmbeddableLabel,
   getEmbedLink,
-} from "@excalidraw/element";
-import { LinearElementEditor } from "@excalidraw/element";
-import { getBoundTextElement, getContainerElement } from "@excalidraw/element";
-import { getLineHeightInPx } from "@excalidraw/element";
+} from "@xiaobaidadada/element";
+import { LinearElementEditor } from "@xiaobaidadada/element";
+import { getBoundTextElement, getContainerElement } from "@xiaobaidadada/element";
+import { getLineHeightInPx } from "@xiaobaidadada/element";
 import {
   isArrowElement,
   isIframeLikeElement,
   isInitializedImageElement,
   isTextElement,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import { getContainingFrame } from "@excalidraw/element";
+import { getContainingFrame } from "@xiaobaidadada/element";
 
-import { getCornerRadius, isPathALoop } from "@excalidraw/element";
+import { getCornerRadius, isPathALoop } from "@xiaobaidadada/element";
 
-import { ShapeCache } from "@excalidraw/element";
+import { ShapeCache } from "@xiaobaidadada/element";
 
-import { getElementAbsoluteCoords } from "@excalidraw/element";
+import { getElementAbsoluteCoords } from "@xiaobaidadada/element";
 
 import type {
   ExcalidrawElement,
   ExcalidrawTextElementWithContainer,
   NonDeletedExcalidrawElement,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import type { RenderableElementsMap, SVGRenderConfig } from "../scene/types";
 import type { AppState, BinaryFiles } from "../types";

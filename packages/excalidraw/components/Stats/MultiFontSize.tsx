@@ -1,18 +1,18 @@
 import {
   getBoundTextElement,
   redrawTextBoundingBox,
-} from "@excalidraw/element";
-import { hasBoundTextElement, isTextElement } from "@excalidraw/element";
+} from "@xiaobaidadada/element";
+import { hasBoundTextElement, isTextElement } from "@xiaobaidadada/element";
 
-import { isInGroup } from "@excalidraw/element";
+import { isInGroup } from "@xiaobaidadada/element";
 
 import type {
   ExcalidrawElement,
   ExcalidrawTextElement,
   NonDeletedSceneElementsMap,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
-import type { Scene } from "@excalidraw/element";
+import type { Scene } from "@xiaobaidadada/element";
 
 import { fontSizeIcon } from "../icons";
 

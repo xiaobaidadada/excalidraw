@@ -1,8 +1,8 @@
-import { pointFrom } from "@excalidraw/math";
-import { arrayToMap, type Bounds, ROUNDNESS } from "@excalidraw/common";
+import { pointFrom } from "@xiaobaidadada/math";
+import { arrayToMap, type Bounds, ROUNDNESS } from "@xiaobaidadada/common";
 import { API } from "@excalidraw/excalidraw/tests/helpers/api";
 
-import type { LocalPoint } from "@excalidraw/math";
+import type { LocalPoint } from "@xiaobaidadada/math";
 
 import {
   elementsOverlappingBBox,

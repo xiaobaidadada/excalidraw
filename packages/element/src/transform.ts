@@ -1,4 +1,4 @@
-import { pointFrom, type LocalPoint } from "@excalidraw/math";
+import { pointFrom, type LocalPoint } from "@xiaobaidadada/math";
 
 import {
   DEFAULT_FONT_FAMILY,
@@ -14,7 +14,7 @@ import {
   isDevEnv,
   toBrandedType,
   getLineHeight,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import type { MarkOptional } from "@excalidraw/common/utility-types";
 

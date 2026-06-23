@@ -1,18 +1,18 @@
-import { round } from "@excalidraw/math";
+import { round } from "@xiaobaidadada/math";
 import clsx from "clsx";
 import throttle from "lodash.throttle";
 import { useEffect, useMemo, useState, memo } from "react";
 
-import { STATS_PANELS } from "@excalidraw/common";
-import { getCommonBounds } from "@excalidraw/element";
-import { getUncroppedWidthAndHeight } from "@excalidraw/element";
-import { isImageElement } from "@excalidraw/element";
+import { STATS_PANELS } from "@xiaobaidadada/common";
+import { getCommonBounds } from "@xiaobaidadada/element";
+import { getUncroppedWidthAndHeight } from "@xiaobaidadada/element";
+import { isImageElement } from "@xiaobaidadada/element";
 
-import { frameAndChildrenSelectedTogether } from "@excalidraw/element";
+import { frameAndChildrenSelectedTogether } from "@xiaobaidadada/element";
 
-import { elementsAreInSameGroup } from "@excalidraw/element";
+import { elementsAreInSameGroup } from "@xiaobaidadada/element";
 
-import type { NonDeletedExcalidrawElement } from "@excalidraw/element/types";
+import type { NonDeletedExcalidrawElement } from "@xiaobaidadada/element/types";
 
 import { t } from "../../i18n";
 import { isGridModeEnabled } from "../../snapping";

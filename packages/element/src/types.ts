@@ -1,4 +1,4 @@
-import type { LocalPoint, Radians } from "@excalidraw/math";
+import type { LocalPoint, Radians } from "@xiaobaidadada/math";
 
 import type {
   FONT_FAMILY,
@@ -6,7 +6,7 @@ import type {
   TEXT_ALIGN,
   THEME,
   VERTICAL_ALIGN,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
 import type {
   MakeBrand,

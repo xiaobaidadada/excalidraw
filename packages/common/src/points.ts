@@ -2,7 +2,7 @@ import {
   pointFromPair,
   type GlobalPoint,
   type LocalPoint,
-} from "@excalidraw/math";
+} from "@xiaobaidadada/math";
 
 import type { NullableGridSize } from "@excalidraw/excalidraw/types";
 

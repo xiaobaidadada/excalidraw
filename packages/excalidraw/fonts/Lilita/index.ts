@@ -1,4 +1,4 @@
-import { GOOGLE_FONTS_RANGES } from "@excalidraw/common";
+import { GOOGLE_FONTS_RANGES } from "@xiaobaidadada/common";
 
 import { type ExcalidrawFontFaceDescriptor } from "../Fonts";
 

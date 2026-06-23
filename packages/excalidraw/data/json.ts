@@ -3,9 +3,9 @@ import {
   getExportSource,
   MIME_TYPES,
   VERSIONS,
-} from "@excalidraw/common";
+} from "@xiaobaidadada/common";
 
-import type { ExcalidrawElement, NonDeleted } from "@excalidraw/element/types";
+import type { ExcalidrawElement, NonDeleted } from "@xiaobaidadada/element/types";
 
 import type { MaybePromise } from "@excalidraw/common/utility-types";
 

@@ -1,6 +1,6 @@
-import { ROUNDNESS, assertNever } from "@excalidraw/common";
+import { ROUNDNESS, assertNever } from "@xiaobaidadada/common";
 
-import { pointsEqual } from "@excalidraw/math";
+import { pointsEqual } from "@xiaobaidadada/math";
 
 import type { ElementOrToolType } from "@excalidraw/excalidraw/types";
 

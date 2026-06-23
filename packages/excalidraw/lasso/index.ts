@@ -2,28 +2,28 @@ import {
   type GlobalPoint,
   type LineSegment,
   pointFrom,
-} from "@excalidraw/math";
+} from "@xiaobaidadada/math";
 
-import { getElementLineSegments } from "@excalidraw/element";
-import { LinearElementEditor } from "@excalidraw/element";
+import { getElementLineSegments } from "@xiaobaidadada/element";
+import { LinearElementEditor } from "@xiaobaidadada/element";
 import {
   isFrameLikeElement,
   isLinearElement,
   isTextElement,
-} from "@excalidraw/element";
+} from "@xiaobaidadada/element";
 
-import { getFrameChildren } from "@excalidraw/element";
-import { selectGroupsForSelectedElements } from "@excalidraw/element";
+import { getFrameChildren } from "@xiaobaidadada/element";
+import { selectGroupsForSelectedElements } from "@xiaobaidadada/element";
 
-import { getContainerElement } from "@excalidraw/element";
+import { getContainerElement } from "@xiaobaidadada/element";
 
-import { arrayToMap, easeOut, isShallowEqual } from "@excalidraw/common";
+import { arrayToMap, easeOut, isShallowEqual } from "@xiaobaidadada/common";
 
 import type {
   ExcalidrawElement,
   ExcalidrawLinearElement,
   NonDeleted,
-} from "@excalidraw/element/types";
+} from "@xiaobaidadada/element/types";
 
 import { AnimatedTrail } from "../animatedTrail";
 
